@@ -84,7 +84,9 @@ Double-tile range, medium attack speed, medium damage.
 **Higher rarity effects:**  
 Increase in damage.
 ### Specialty weapons
-TDB
+#### Skullbringer's Axe ![#ff8000](https://placehold.it/15/ff8000/000000?text=+) `Legendary`
+Single-tile range, medium attack speed, high damage.  
+When an enemy player is hit, and has 0 shield, Skullbringer's Axe deals damage so that the enemy player only has 2 HP left.
 
 ## Potions and the likes
 There exists a range of different items which will give your more health, mana or shield. These are listed here:
@@ -143,3 +145,5 @@ Representation: `W`
 ### Barynn the Skullbringer
 Level: 10  
 Representation: `S`
+Loot:  
+* Skullbringer's Axe
