@@ -11,7 +11,7 @@ There are two different types of death in the game; `player death` and `monster 
 When you're killed by another player, there's no way out. You're done for.
 
 ### Monster death
-When you're killed by a monster, you're generally done for, but a range of items exist which, if held in inventory, will revive you upon a monster death. These are rare though, but could help you in a tough spot.
+When you're killed by a monster, you're generally done for, but a some items exist which will revive you upon a monster death. These are rare though, but could help you in a tough spot.
 
 # Controls
 `W A S D` or `↑ ← ↓ →` moves your player.  
@@ -43,8 +43,12 @@ Items and monsters in the game can have the following rarities, from worst to be
 * ![#ff8000](https://placehold.it/15/ff8000/000000?text=+) `Legendary`
 
 # Items
-Each item in the game can have any type of rarity.
 
 ## Weapons
-There are eight different weapons in the game. The weapons range in their rarity,
-### Longbow
+Each regular weapon in the game can have any type of rarity. The higher the rarity, the better and stronger the weapon.
+
+Specialty weapons exist, which are weapons that can only have the legendary rarity, and can only be obtained as rare loot from legendary monsters.
+
+There are eight different regular weapons in the game, and currently four specialty weapons.
+### Regular weapons
+#### Shortbow
