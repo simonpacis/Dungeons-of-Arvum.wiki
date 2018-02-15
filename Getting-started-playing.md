@@ -118,24 +118,24 @@ A monster has a certain level, and will automatically attack a nearby player, if
 ## Regular monsters
 ### Thief
 Level: 1  
-Representation: T
+Representation: `T`
 ### Archer Thief
 Level: 1  
-Representation: A
+Representation: `A`
 ### Cougarbat
 Level: 2  
-Representation: C
+Representation: `C`
 ### Oak owl
 Level: 3  
-Representation: O
+Representation: `O`
 ### Bannerbear
 Level: 4  
-Representation: B
+Representation: `B`
 ### Wyvern
 Level: 5  
-Representation: W
+Representation: `W`
 
 ## Bosses
 ### Barynn the Skullbringer
 Level: 10  
-Representation: S
+Representation: `S`
