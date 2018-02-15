@@ -52,8 +52,17 @@ Specialty weapons exist, which are weapons that can only have the legendary rari
 There are currently eight different regular weapons in the game, and four specialty weapons.
 ### Regular weapons
 #### Shortbow
+Short range, high firing rate, low damage.  
+_Higher rarity effects:_
+Higher firing rate, increase in damage.
 #### Longbow
+Long range, low firing rate, medium damage.  
+_Higher rarity effects:_
+Higher firing rate, increase in damage.
 #### Crossbow
+Medium range, very low firing rate, high damage.  
+_Higher rarity effects:_
+Higher firing rate, increase in damage.
 #### Shortsword
 #### Longsword
 #### Two-handed sword
