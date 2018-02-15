@@ -85,7 +85,7 @@ Double-tile range, medium attack speed, medium damage.
 Increase in damage.
 ### Specialty weapons
 #### Skullbringer's Axe ![#ff8000](https://placehold.it/15/ff8000/000000?text=+) `Legendary`
-Single-tile range, medium attack speed, high damage.  
+Single-tile range, medium attack speed, exceptionally high damage.  
 When an enemy player is hit, and has 0 shield, Skullbringer's Axe deals damage so that the enemy player only has 2 HP left.
 
 ## Potions and the likes
