@@ -49,6 +49,14 @@ Each regular weapon in the game can have any type of rarity. The higher the rari
 
 Specialty weapons exist, which are weapons that can only have the legendary rarity, and can only be obtained as rare loot from legendary monsters.
 
-There are eight different regular weapons in the game, and currently four specialty weapons.
+There are currently eight different regular weapons in the game, and four specialty weapons.
 ### Regular weapons
 #### Shortbow
+#### Longbow
+#### Crossbow
+#### Shortsword
+#### Longsword
+#### Two-handed sword
+#### Spear
+#### Glaive
+### Specialty weapons
