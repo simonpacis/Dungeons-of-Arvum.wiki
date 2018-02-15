@@ -2,6 +2,17 @@ Welcome to the Dungeons of Arvum guide to getting started with playing!
 
 _Please note: This guide is based on projected developments, and is not applicable to the current version of the game. The game is undergoing a revamp and shift in focus, from a purely roguelike inspired game, to a roguelike and loosely battle royale inspired game._
 
+# Overview
+The purpose of the game is to be the last man standing. When all other players are dead, you are victorious. The game contains monsters which you can battle, and which give you XP and loot when killed. Race to become the strongest player, and slay the other players to be victorious.
+
+## Types of death
+There are two different types of death in the game; `player death` and `monster death`.  
+### Player death
+When you're killed by another player, there's no way out. You're done for.
+
+### Monster death
+When you're killed by a monster, you're generally done for, but a range of items exist which, if held in inventory, will revive you upon a monster death. These are rare though, but could help you in a tough spot.
+
 # Controls
 `W A S D` or `↑ ← ↓ →` moves your player.  
 `1 through 9` uses the corresponding item in your inventory.  
