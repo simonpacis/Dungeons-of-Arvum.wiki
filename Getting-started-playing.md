@@ -109,24 +109,33 @@ Grants you 50 shield.
 Grants you max shield.
 
 # Monsters
-Currently there exists 6 regular monsters, and 1 boss. More to be added ASAP.
+Currently there exists 6 regular monsters, and 1 boss. More to be added ASAP.  
+
+Each monster is represented by a letter.  
 
 A monster has a certain level, and will automatically attack a nearby player, if that player is either the same level or below the level of the monster. As soon as the player outranks the monster, the monster will only attack the player, if the player attacks the monster first.
 
 ## Regular monsters
-### Bandit
-Level: 1
-### Archer Bandit
-Level: 1
-### Wolfbat
-Level: 2
+### Thief
+Level: 1  
+Representation: T
+### Archer Thief
+Level: 1  
+Representation: A
+### Cougarbat
+Level: 2  
+Representation: C
 ### Oak owl
-Level: 3
+Level: 3  
+Representation: O
 ### Bannerbear
-Level: 4
+Level: 4  
+Representation: B
 ### Wyvern
-Level: 5
+Level: 5  
+Representation: W
 
 ## Bosses
 ### Barynn the Skullbringer
-Level: 10
+Level: 10  
+Representation: S
