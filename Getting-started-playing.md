@@ -147,3 +147,8 @@ Level: 10
 Representation: `S`  
 Loot:  
 * Skullbringer's Axe
+### Noxzirah
+Level: 10  
+Representation: `N`  
+Loot:  
+* Noxzirah's Kiss
