@@ -2,6 +2,16 @@ Welcome to the Dungeons of Arvum guide to getting started with playing!
 
 _Please note: This guide is based on projected developments, and is not applicable to the current version of the game. The game is undergoing a revamp and shift in focus, from a purely roguelike inspired game, to a roguelike and loosely battle royale inspired game._
 
+# Controls
+`W A S D` or `↑ ← ↓ →` moves your player.  
+`1 through 9` uses the corresponding item in your inventory.  
+`U I` uses either spell one or spell two in your spellbook.  
+`R` triggers suspension.  
+`G` sets waypoint.  
+`F` interacts, if possible.  
+`Q` uses health potion.  
+`E` uses mana potion.
+  
 # Core elements
 Every player has an inventory and a spellbook. You can have up to 9 items in your inventory at any given point in time, and 2 different types of spells in your spellbook.
 
