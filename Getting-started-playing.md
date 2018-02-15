@@ -22,7 +22,7 @@ Items and monsters in the game can have the following rarities, from worst to be
 * ![#a335ee](https://placehold.it/15/a335ee/000000?text=+) `Epic`
 * ![#ff8000](https://placehold.it/15/ff8000/000000?text=+) `Legendary`
 
-Each item in the game has a rarity. The same item can have a varying rarity, which changes the stats of said item.
+Each item in the game can have any type of rarity.
 
 ## Weapons
 There are eight different weapons in the game. The weapons range in their rarity,
