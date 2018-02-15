@@ -89,13 +89,13 @@ TDB
 ## Potions and the likes
 There exists a range of different items which will give your more health, mana or shield. These are listed here:
 
-#### Health potion ![#1eff00](https://placehold.it/100x15/ffffff/ffffff?text=Uncommon)
+#### Health potion ![#1eff00](https://placehold.it/100x30/ffffff/ffffff?text=Uncommon)
 Grants you 10 HP.
-#### Health jug ![#a335ee](https://placehold.it/100x15/a335ee/ffffff?text=Epic)
+#### Health jug ![#a335ee](https://placehold.it/100x30/a335ee/ffffff?text=Epic)
 Restores your HP to full.
-#### Minor shieldgiver ![#1eff00](https://placehold.it/100x15/1eff00/ffffff?text=Uncommon)
+#### Minor shieldgiver ![#1eff00](https://placehold.it/100x30/1eff00/ffffff?text=Uncommon)
 Grants you 10 shield.
-#### Medium shieldgiver ![#0070ff](https://placehold.it/100x15/0070ff/ffffff?text=Strong)
+#### Medium shieldgiver ![#0070ff](https://placehold.it/100x30/0070ff/ffffff?text=Strong)
 Grants you 25 shield.
-#### Major shieldgiver ![#a335ee](https://placehold.it/100x15/a335ee/ffffff?text=Epic)
+#### Major shieldgiver ![#a335ee](https://placehold.it/100x30/a335ee/ffffff?text=Epic)
 Grants you 50 shield.
