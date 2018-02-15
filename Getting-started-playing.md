@@ -105,3 +105,5 @@ Grants you 10 shield.
 Grants you 25 shield.
 #### Major shieldgiver ![#0070ff](https://placehold.it/15/0070ff/000000?text=+) `Strong`
 Grants you 50 shield.
+#### THE SHIELDGIVER ![#ff8000](https://placehold.it/15/ff8000/000000?text=+) `Legendary`
+Grants you max shield.
