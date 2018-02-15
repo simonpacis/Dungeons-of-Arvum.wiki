@@ -144,6 +144,6 @@ Representation: `W`
 ## Bosses
 ### Barynn the Skullbringer
 Level: 10  
-Representation: `S`
+Representation: `S`  
 Loot:  
 * Skullbringer's Axe
