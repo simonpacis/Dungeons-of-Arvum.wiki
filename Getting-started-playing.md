@@ -93,6 +93,12 @@ There exists a range of different items which will give your more health, mana o
 Grants you 10 HP.
 #### Health jug ![#a335ee](https://placehold.it/15/a335ee/000000?text=+) `Epic`
 Restores your HP to full.
+#### Mana potion ![#1eff00](https://placehold.it/15/1eff00/000000?text=+) `Uncommon`
+Grants you 10 mana.
+#### Major mana potion ![#a335ee](https://placehold.it/15/a335ee/000000?text=+) `Epic`
+Grants you 50 mana.
+#### Mana jug ![#ff8000](https://placehold.it/15/ff8000/000000?text=+) `Legendary`
+Restores your mana to full.
 #### Minor shieldgiver ![#1eff00](https://placehold.it/15/1eff00/000000?text=+) `Uncommon`
 Grants you 10 shield.
 #### Medium shieldgiver ![#0070ff](https://placehold.it/15/0070ff/000000?text=+) `Strong`
