@@ -10,7 +10,7 @@ _Please note: This guide is based on projected developments, and is not applicab
 `G` sets waypoint.  
 `F` interacts, if possible.  
 `Q` uses health potion.  
-`E` uses mana potion.
+`E` uses mana potion.  
 `H` enters settings menu.
   
 # Core elements
