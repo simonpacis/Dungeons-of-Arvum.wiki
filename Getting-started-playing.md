@@ -84,3 +84,18 @@ Double-tile range, medium attack speed, medium damage.
 **Higher rarity effects:**  
 Increase in damage.
 ### Specialty weapons
+TDB
+
+## Potions and the likes
+There exists a range of different items which will give your more health, mana or shield. These are listed here:
+
+#### Health potion
+Grants you 10 HP.
+#### Health jug
+Restores your HP to full.
+#### Minor shieldgiver ![#1eff00](https://placehold.it/15/1eff00/000000?text=+)
+Grants you 10 shield.
+#### Medium shieldgiver. ![#0070ff](https://placehold.it/15/0070ff/000000?text=+)
+Grants you 25 shield.
+#### Major shieldgiver ![#a335ee](https://placehold.it/15/a335ee/000000?text=+)
+Grants you 50 shield.
