@@ -11,7 +11,7 @@ There are two different types of death in the game; `player death` and `monster 
 When you're killed by another player, there's no way out. You're done for.
 
 ### Monster death
-When you're killed by a monster, you're generally done for, but a some items exist which will revive you upon a monster death. These are rare though, but could help you in a tough spot.
+When you're killed by a monster, you're generally done for, but some items exist which will revive you upon a monster death. These are rare though, but could help you in a tough spot.
 
 # Controls
 `W A S D` or `↑ ← ↓ →` moves your player.  
