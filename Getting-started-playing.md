@@ -23,9 +23,7 @@ So, if you're level 5 you have a max of 40 HP and 500 shield.
 
 When you're damaged, the shield goes first, and when that reaches 0, you start to take damage to your HP.
 
-
-# Items
-## Rarities
+# Rarities
 Items and monsters in the game can have the following rarities, from worst to best:
 * ![#ffffff](https://placehold.it/15/ffffff/000000?text=+) `Common`
 * ![#1eff00](https://placehold.it/15/1eff00/000000?text=+) `Uncommon`
@@ -33,6 +31,7 @@ Items and monsters in the game can have the following rarities, from worst to be
 * ![#a335ee](https://placehold.it/15/a335ee/000000?text=+) `Epic`
 * ![#ff8000](https://placehold.it/15/ff8000/000000?text=+) `Legendary`
 
+# Items
 Each item in the game can have any type of rarity.
 
 ## Weapons
