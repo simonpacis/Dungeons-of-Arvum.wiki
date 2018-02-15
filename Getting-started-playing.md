@@ -109,7 +109,7 @@ Grants you 50 shield.
 Grants you max shield.
 
 ## Miscellaneous items
-### Noxzirah's Kiss ![#ff8000](https://placehold.it/15/ff8000/000000?text=+) `Legendary`
+#### Noxzirah's Kiss ![#ff8000](https://placehold.it/15/ff8000/000000?text=+) `Legendary`
 Resurrects you in the nearest room with doors, with 5 HP and 0 shield.
 
 # Monsters
