@@ -115,7 +115,7 @@ Grants you max shield.
 Resurrects you in the nearest room with doors, with 5 HP and 0 shield. Only applies to monster deaths.
 
 # Monsters
-Currently there exists 6 regular monsters, and 1 boss. More to be added ASAP.  
+Currently there exists 6 regular monsters, and 2 bosses.  
 
 Each monster is represented by a letter.  
 
