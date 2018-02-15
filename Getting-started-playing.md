@@ -11,6 +11,7 @@ _Please note: This guide is based on projected developments, and is not applicab
 `F` interacts, if possible.  
 `Q` uses health potion.  
 `E` uses mana potion.
+`H` enters settings menu.
   
 # Core elements
 Every player has an inventory and a spellbook. You can have up to 9 items in your inventory at any given point in time, and 2 different types of spells in your spellbook.
