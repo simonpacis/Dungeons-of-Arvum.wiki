@@ -64,8 +64,23 @@ Medium range, very low firing rate, high damage.
 _Higher rarity effects:_
 Higher firing rate, increase in damage.
 #### Shortsword
+Single-tile range, high attack speed, medium damage.
+_Higher rarity effects:_
+Increase in damage.
 #### Longsword
+Single-tile range, medium attack speed, high damage.
+_Higher rarity effects:_
+Increase in damage.
 #### Two-handed sword
+Single-tile range, low attack speed, very high damage.
+_Higher rarity effects:_
+Increase in damage.
 #### Spear
+Double-tile range, medium attack speed, medium damage.
+_Higher rarity effects:_
+Increase in attack speed.
 #### Glaive
+Double-tile range, medium attack speed, medium damage.
+_Higher rarity effects:_
+Increase in damage.
 ### Specialty weapons
