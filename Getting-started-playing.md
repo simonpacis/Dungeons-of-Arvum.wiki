@@ -80,7 +80,7 @@ Double-tile range, medium attack speed, medium damage.
 **Higher rarity effects:**  
 Increase in attack speed.
 #### Glaive
-Double-tile range, medium attack speed, medium damage.
+Double-tile range, medium attack speed, medium damage.  
 **Higher rarity effects:**  
 Increase in damage.
 ### Specialty weapons
