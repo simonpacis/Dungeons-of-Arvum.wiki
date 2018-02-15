@@ -53,34 +53,34 @@ There are currently eight different regular weapons in the game, and four specia
 ### Regular weapons
 #### Shortbow
 Short range, high firing rate, low damage.  
-_Higher rarity effects:_
+_Higher rarity effects:_  
 Higher firing rate, increase in damage.
 #### Longbow
 Long range, low firing rate, medium damage.  
-_Higher rarity effects:_
+_Higher rarity effects:_  
 Higher firing rate, increase in damage.
 #### Crossbow
 Medium range, very low firing rate, high damage.  
-_Higher rarity effects:_
+_Higher rarity effects:_  
 Higher firing rate, increase in damage.
 #### Shortsword
-Single-tile range, high attack speed, medium damage.
-_Higher rarity effects:_
+Single-tile range, high attack speed, medium damage.  
+_Higher rarity effects:_  
 Increase in damage.
 #### Longsword
-Single-tile range, medium attack speed, high damage.
-_Higher rarity effects:_
+Single-tile range, medium attack speed, high damage.  
+_Higher rarity effects:_  
 Increase in damage.
 #### Two-handed sword
-Single-tile range, low attack speed, very high damage.
-_Higher rarity effects:_
+Single-tile range, low attack speed, very high damage.  
+_Higher rarity effects:_  
 Increase in damage.
 #### Spear
-Double-tile range, medium attack speed, medium damage.
-_Higher rarity effects:_
+Double-tile range, medium attack speed, medium damage.  
+_Higher rarity effects:_  
 Increase in attack speed.
 #### Glaive
 Double-tile range, medium attack speed, medium damage.
-_Higher rarity effects:_
+_Higher rarity effects:_  
 Increase in damage.
 ### Specialty weapons
