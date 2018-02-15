@@ -107,3 +107,26 @@ Grants you 25 shield.
 Grants you 50 shield.
 #### THE SHIELDGIVER ![#ff8000](https://placehold.it/15/ff8000/000000?text=+) `Legendary`
 Grants you max shield.
+
+# Monsters
+Currently there exists 6 regular monsters, and 1 boss. More to be added ASAP.
+
+A monster has a certain level, and will automatically attack a nearby player, if that player is either the same level or below the level of the monster. As soon as the player outranks the monster, the monster will only attack the player, if the player attacks the monster first.
+
+## Regular monsters
+### Bandit
+Level: 1
+### Archer Bandit
+Level: 1
+### Wolfbat
+Level: 2
+### Oak owl
+Level: 3
+### Bannerbear
+Level: 4
+### Wyvern
+Level: 5
+
+## Bosses
+### Barynn the Skullbringer
+Level: 10
