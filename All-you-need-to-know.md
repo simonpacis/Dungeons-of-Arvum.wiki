@@ -16,12 +16,10 @@ When you're killed by a monster, you're generally done for, but some items exist
 # Controls
 `W A S D` or `↑ ← ↓ →` moves your player.  
 `1 through 9` uses the corresponding item in your inventory.  
-`U I` uses either spell one or spell two in your spellbook.  
+`Q E` uses either spell one or spell two in your spellbook.  
 `R` triggers suspension.  
 `G` sets waypoint.  
 `F` interacts, if possible.  
-`Q` uses health potion.  
-`E` uses mana potion.  
 `H` enters settings menu.
   
 # Core elements
