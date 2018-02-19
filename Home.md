@@ -177,7 +177,12 @@ Currently there exists 6 regular monsters, and 2 bosses.
 
 Each monster is represented by a letter.  
 
-A monster has a certain level, and will automatically attack a nearby player, if that player is either the same level or below the level of the monster. As soon as the player outranks the monster, the monster will only attack the player, if the player attacks the monster first.
+### Aggression
+A monster has a certain level, and will automatically attack a nearby player, if that player is either the same level or below the level of the monster. As soon as the player outranks the monster, the monster will only attack the player, if the player attacks the monster first.  
+
+If the monster is aggressive, it will appear red, but if it is passive it will appear green. This way you can easily tell if you should fear or not.  
+
+![#ff8000](https://placehold.it/15/ff8000/000000?text=+) `Legendary` monsters always appear with the legendary color, no matter if they're aggressive or not. Make sure you know their levels, so you know whether to fear them or not.
 
 ## Regular monsters
 ### Thief
