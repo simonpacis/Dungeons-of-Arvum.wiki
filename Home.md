@@ -105,7 +105,7 @@ Single-tile range, medium attack speed, surprisingly low damage.
 Double-tile range, low attack speed, surprisingly high damage.  
 **Abilities:**
 * _Hookstun_: When an enemy is hit, there is a 50% chance the enemy will be stunned for 2 seconds. Hookstun has a 10 second cooldown.
-* _Poisoned tip_: When an enemy is hit, there is a 40% chance the enemy will be poisoned for 10 seconds, dealing from 10-20 damage per second. Poisoned tip has a 40 second cooldown.
+* _Poisoned tip_: When an enemy is hit, there is a 10% chance the enemy will be poisoned for 10 seconds, dealing from 10-20 damage per second. Poisoned tip has a 40 second cooldown.
 
 ## Potions and the likes
 There exists a range of different items which will give your more health, mana or shield. These are listed here:
