@@ -127,6 +127,45 @@ Grants you max shield.
 #### Noxzirah's Kiss ![#ff8000](https://placehold.it/15/ff8000/000000?text=+) `Legendary`
 Resurrects you in the nearest room with doors, with 5 HP and 0 shield. Only applies to monster deaths.
 
+# Spells
+At any given point in time, you can have two spells in your spellbook. There exists 3 different spells in the game. Each spell can be upgraded four times, before being maxed out.  
+Each spell belongs to one of the following three elements:
+* Fire
+* Ice
+* Lightning
+
+Spells are obtained through scrolls, which are items that can be looted or bought. There exists three different scrolls:
+* Scroll of Fire
+* Scroll of Ice
+* Scroll of Lightning
+
+When you read a scroll, you either learn the base spell of that element, or upgrade your spell of that element to the next level.
+
+## Fire spells
+Fire spells are decidedly focused on damage. If you want to deal high damage with your spells, fire is the route to go.
+### Fireball
+### Fireblast
+### Fireblaze
+### Firestorm
+### Inferno
+
+## Ice spells
+Ice spells are decidedly focused on slowing and stunning. If you want to slow your opponents, or freeze them in place, ice is the route to go.
+### Frostball
+### Frostblast
+### Frostwind
+### Frostitude
+### Glacier
+
+## Lightning spells
+_(Subject to change)  _
+Lightning spells are decidedly focused on delayed damage, or interesting effects. If you want to augment fire spells or weapon damage, or if you want to confuse or potentially stun enemies, lightning is the route to go.
+### Lightningball
+### Lightningblast
+### Lightningstrike
+### Lightningdeath
+### Thunderstorm
+
 # Monsters
 Currently there exists 6 regular monsters, and 2 bosses.  
 
