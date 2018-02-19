@@ -97,8 +97,9 @@ Double-tile range, medium attack speed, medium damage.
 Increase in damage.
 ### Specialty weapons
 #### Skullbringer's Axe ![#ff8000](https://placehold.it/15/ff8000/000000?text=+) `Legendary`
-Single-tile range, medium attack speed, exceptionally high damage.  
-When an enemy player is hit, and has less than 200 shield, Skullbringer's Axe deals 250 damage. This action has a cooldown time of 500 seconds.
+Single-tile range, medium attack speed, surprisingly low damage.  
+**Abilities:**  
+* _Forthskull_: When an enemy player is hit, and has less than 200 shield, Forthskull deals 250 damage. If succesful, Forthskull has a cooldown time of 500 seconds. If the enemy player is hit but has more than 200 shield, Forthskull has a 10 second cooldown.
 
 ## Potions and the likes
 There exists a range of different items which will give your more health, mana or shield. These are listed here:
