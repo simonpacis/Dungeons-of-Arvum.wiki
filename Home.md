@@ -51,11 +51,15 @@ Items and monsters in the game can have the following rarities, from worst to be
 * ![#ff8000](https://placehold.it/15/ff8000/000000?text=+) `Legendary`
 
 # Items
+### Glossary
+**Attack speed**: Determines the speed with which a melee weapon attacks.  
+**Firing rate**: Determines the speed with which a ranged weapon attacks. A high firing rate roughly corresponds to low attack speed.
 
 ## Weapons
+
 Each regular weapon in the game can have any type of rarity. The higher the rarity, the better and stronger the weapon.
 
-Specialty weapons exist, which are weapons that can only have the legendary rarity, and can only be obtained as rare loot from legendary monsters.
+Specialty weapons exist, which are weapons that can only be obtained as loot from bosses.
 
 There are currently eight different regular weapons in the game, and four specialty weapons.
 ### Regular weapons
