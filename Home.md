@@ -102,7 +102,7 @@ Single-tile range, medium attack speed, surprisingly low damage.
 * _Forthskull_: When an enemy player is hit, and has less than 200 shield, Forthskull deals 250 damage. If succesful, Forthskull has a cooldown time of 500 seconds. If the enemy player is hit but has more than 200 shield, Forthskull has a 10 second cooldown.
 
 #### Ezorvio's Hook ![#ff8000](https://placehold.it/15/ff8000/000000?text=+) `Legendary`
-Double-tile range, high attack speed, surprisingly high damage.  
+Double-tile range, low attack speed, surprisingly high damage.  
 **Abilities:**
 * _Hookstun_: When an enemy is hit, there is a 50% chance the enemy will be stunned for 2 seconds. Hookstun has a 10 second cooldown.
 * _Poisoned tip_: When an enemy is hit, there is a 40% chance the enemy will be poisoned for 10 seconds, dealing from 10-20 damage per second. Poisoned tip has a 40 second cooldown.
