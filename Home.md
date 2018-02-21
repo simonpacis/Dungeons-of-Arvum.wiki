@@ -32,6 +32,9 @@ So, if you're level 5 you have a max of 40 HP and 500 shield.
 
 When you're damaged, the shield goes first, and when that reaches 0, you start to take damage to your HP.
 
+## Stamina
+Every player has 10 stamina. One move uses one stamina. Stamina regenerates by itself, at a rate of 10 stamina per second. This essentially means that you can move ten squares per second. This was introduced as a preventative measure, to avoid sprinting at great speeds if the movement keys were pressed continuously.
+
 # Leveling
 When you level up, you receive an additional 5 in maximum HP, and 100 in maximum shield.  
 You also receive 1 powerpoint. Powerpoints can be spent on either Spellpower or Itempower.
