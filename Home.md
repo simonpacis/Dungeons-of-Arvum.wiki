@@ -37,13 +37,6 @@ Every player has 10 stamina. One move uses one stamina. Stamina regenerates by i
 
 # Leveling
 When you level up, you receive an additional 5 in maximum HP, and 100 in maximum shield.  
-You also receive 1 powerpoint. Powerpoints can be spent on either Spellpower or Itempower.
-
-## Spellpower
-Spellpower defines the power of your spells' primary attributes. In case this is damage, the average damage dealt by the spell has 10 added to it. So, if the average damage of the spell, with 0 in spellpower is 15, then the average damage of the spell is 25, when spellpower is 1.
-
-## Itempower
-Itempower defines the power of your items' primary attributes. In case this is damage, the average damage dealt by the item has 10 added to it. So, if the average damage of the item, with 0 in itempower is 15, then the average damage of the item is 25, when itempower is 1.
 
 # Rarities
 Items and monsters in the game can have the following rarities, from worst to best:
