@@ -12,7 +12,14 @@ Weaponry is awesome. Weapons are items that are able to inflict damage or apply 
 
 The code to the dagger can be found here: [dagger.php](https://github.com/simonpacis/Dungeons-of-Arvum/blob/master/classes/items/weapons/swords/dagger.php).
 
-1. First we initiate the variables the weapon will contain. Each variable is explained via a comment. Below all possible variables a weapon can have is listed and explained.
+1. First we create the actual class that will be our weapon. It has to extend the class *Weapon*. Naming conventions of the class follows camelCase.
+
+```php
+class dagger extends Weapon
+{
+```
+
+2. Then we initiate the variables the weapon will contain. Each variable is explained via a comment. Below all possible variables a weapon can have is listed and explained.
 ```php	public $name; //In-game name of the weapon.
 	public $id; //In-game ID of the weapon. The top ID at the moment can be found in the colors.txt file. Increment it by one. This ID is not vital, but some functions in the game does make use of it.
 	public $color; //In-game color of the weapon. This is the color of the radius it makes, the color in the inventory and in the chat box. The color has to match the rarity of the weapon. Rarity color hex codes can be found in colors.txt.
