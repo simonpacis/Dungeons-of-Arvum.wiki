@@ -1,0 +1,28 @@
+# Creation documentation
+
+Want to create some custom items, monsters, shops or characters for Dungeons of Arnum? I'll be working on some documentation for it here. You can always implement something and create a pull request. I'd love to see contributed content! Thanks.
+
+## Items
+
+Items are in theory simple, but items have several subtypes that each warrant their own documentation.
+
+### Weapons
+
+Weaponry is awesome. Weapons are items that are able to inflict damage or apply a different status to mobs and other players. There are ranged weapons and melee weapons. Let's go through the default dagger that everyone spawns with, and I'll explain what every line of code does.
+
+The code to the dagger can be found here: [dagger.php](https://github.com/simonpacis/Dungeons-of-Arvum/blob/master/classes/items/weapons/swords/dagger.php).
+
+1. First we initiate the variables the weapon will contain. Each variable is explained via a comment. Below all possible variables a weapon can have is listed and explained.
+```php	public $name; //In-game name of the weapon.
+	public $id; //In-game ID of the weapon. The top ID at the moment can be found in the colors.txt file. Increment it by one. This ID is not vital, but some functions in the game does make use of it.
+	public $color; //In-game color of the weapon. This is the color of the radius it makes, the color in the inventory and in the chat box. The color has to match the rarity of the weapon. Rarity color hex codes can be found in colors.txt.
+	public $rarity; //This is the rarity of the weapon. The rarities can also be found in colors.txt. The rarity is written in lowercase.
+	public $maxuses; //If the weapon has a max amount of uses before it breaks, this will be out. Use case for this variable includes a bow's ammo. Say it has 10 arrows when picked up, it's $maxuses then has to be 10.
+	public $curuses; //Set to the same as $maxuses on initiation.
+	public $description; //The description of the item. When a player picks up the weapon, this is printed in the chat box, and can always be recalled by hitting the describe button.
+	public $radius_type; //In the future, Dungeons of Arnum will support different types of radii. Like, circle, triangle and other cool stuff. For now, only "cube" is implemented.
+	public $radius_var_1; //The width of the radius cube in tiles. So a melee weapon would have 1. A bow might have 5 or 6 or something.
+	public $radius_var_2; //The height of the radius cube in tiles. So a melee weapon would have 1. A bow might have 5 or 6 or something.
+	public $level; //The level required by the player to use this weapon.
+	public $no_sell; //Optional. If set to true the player cannot sell the weapon to a store. It is still droppable though.
+```
