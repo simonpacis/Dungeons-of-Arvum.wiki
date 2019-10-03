@@ -27,9 +27,22 @@ class dagger extends Weapon
 	public $maxuses; //If the weapon has a max amount of uses before it breaks, this will be out. Use case for this variable includes a bow's ammo. Say it has 10 arrows when picked up, it's $maxuses then has to be 10.
 	public $curuses; //Set to the same as $maxuses on initiation.
 	public $description; //The description of the item. When a player picks up the weapon, this is printed in the chat box, and can always be recalled by hitting the describe button.
+        public $attack_speed; //How often the weapon can attack. Set to 0 for no limit. Defined in seconds per attack. So 0.5 means the weapon can attack every half second.
 	public $radius_type; //In the future, Dungeons of Arnum will support different types of radii. Like, circle, triangle and other cool stuff. For now, only "cube" is implemented.
 	public $radius_var_1; //The width of the radius cube in tiles. So a melee weapon would have 1. A bow might have 5 or 6 or something.
 	public $radius_var_2; //The height of the radius cube in tiles. So a melee weapon would have 1. A bow might have 5 or 6 or something.
 	public $level; //The level required by the player to use this weapon.
 	public $no_sell; //Optional. If set to true the player cannot sell the weapon to a store. It is still droppable though.
+```
+
+Next step is the use() function. This is what happens when the player hits the number that the item is in in the inventory. As this is a weapon, by using the weapon we'll create a radius so the player can see who'll be hit by the weapon
+
+```php
+public function use($thisplayer) //This function is called when the player hits the corresponding key. $thisplayer contains the player who's using the weapon.
+{
+	if(parent::can_attack($this, $thisplayer, false)) //Check if we can attack. This checks attack_speed and level requirements.
+	{
+		parent::create_radius($thisplayer, $this->radius_type, $this->radius_var_1, $this->radius_var_2, $this->color); //If we can attack, create the radius visually, so the player can see who'll be hit.
+	}
+}
 ```
