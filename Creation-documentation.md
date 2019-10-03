@@ -60,6 +60,10 @@ public function useRadius($thisplayer) //Called when the player hits the corresp
 }
 ```
 
+Explanation of damage_in_radius function. Implemented in Weapon class, which dagger extends.
+
 ```php
 damage_in_radius($damage, $damage_type, $thisplayer, $radius_type, $radius_var_1, $radius_var_2) {} //Please note that $damage_type is only used for printing what type of damage the player received in the chat box. Maybe something related to this will be implemented later.
 ```
+
+And that's it for the dagger! It's now implemented successfully.
