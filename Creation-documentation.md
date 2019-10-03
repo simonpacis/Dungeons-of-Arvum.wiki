@@ -46,3 +46,20 @@ public function use($thisplayer) //This function is called when the player hits 
 	}
 }
 ```
+
+Then the function that'll be called when the player hits the corresponding key again.
+
+```php
+public function useRadius($thisplayer) //Called when the player hits the corresponding key again.
+{
+	if(parent::can_attack($this, $thisplayer)) //We check if the player can still use the weapon. The third argument (set_new_time) is now omitted, as it's set to true by default. We do this because we're not just checking whether or not the player can use the weapon, now the player is actually using the weapon.
+	{
+		parent::damage_in_radius(1, "melee", $thisplayer, $this->radius_type, $this->radius_var_1, $this->radius_var_2); //Deal damage in the weapon's radius. Arguments are listed below.
+		parent::unset_radius($thisplayer); //Unset the visual radius.
+	}
+}
+```
+
+```php
+damage_in_radius($damage, $damage_type, $thisplayer, $radius_type, $radius_var_1, $radius_var_2) {} //Please note that $damage_type is only used for printing what type of damage the player received in the chat box. Maybe something related to this will be implemented later.
+```
