@@ -1,5 +1,3 @@
-# Creation documentation
-
 Want to create some custom items, monsters, shops or characters for Dungeons of Arnum? I'll be working on some documentation for it here. You can always implement something and create a pull request. I'd love to see contributed content! Thanks.
 
 ## Items
