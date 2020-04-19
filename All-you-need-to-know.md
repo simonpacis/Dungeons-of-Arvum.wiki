@@ -1,3 +1,6 @@
+# SEVERELY OUTDATED
+
+
 Here's all you need to know about Dungeons of Arvum!
 
 _Please note: This guide is based on projected developments, and is not applicable to the current version of the game. The game is undergoing a revamp and shift in focus, from a purely roguelike inspired game, to a roguelike and loosely battle royale inspired game._
