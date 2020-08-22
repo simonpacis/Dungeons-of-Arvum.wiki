@@ -40,3 +40,7 @@ Then, we turn to runkit, calling the function "runkit7_function_redefine", which
 1. Name of function to redefine
 2. Argument list for the function
 3. Code for new function as a string
+
+And that's all there is to it. Whenever Dungeons of Arvum calls `getItem()`, it calls our new function that we have defined.
+
+Good luck writing mods.
