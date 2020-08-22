@@ -9,3 +9,34 @@ Simply create a folder in the "mods" folder called whatever you want. Let's call
 $active_mods = ["lotr"];
 ```
 
+## Writing code
+Any .php-file in the "lotr" folder will now automatically be included on server boot. You can now write as much code as you want, but you will eventually run into the problem of not being able to redeclare functions that have already been declared.
+
+### Redeclaring functions
+This cannot be handled gracefully in PHP, as redeclaring functions is not officially possible. Instead, we turn to the extension called "runkit". This can easily be installed through PECL. Make sure to install runkit7 [https://github.com/runkit7/runkit7](https://github.com/runkit7/runkit7)!
+
+After installing runkit, here's an example of how the "getItem" function declared in "population.php" is redeclared in a mod:
+
+```php
+<?php
+
+function override_getItem(){
+	$item = new queronsLongSword();;
+	return clone $item;
+}
+
+$override_getItem = callableToString("override_getItem");
+runkit7_function_redefine('getItem', '$min_rarity = "common", $max_rarity = "legendary", $limited_only = false, $generic_only = false, $loot_chance = 1, $potions_only = false', $override_getItem);
+```
+
+I'll go through it line for line.
+
+First, we have the new function that is supposed to override the old function. Let's call it "override_getItem". You do not need to define arguments here, as runkit will take care of this for us later. In this function you write the new code for the getItem function. In this case, we make sure that anything that calls getItem gets a Queron's Longsword back.
+
+Now, we have to convert our new function to a string, so we can pass it on to runkit. We put it in a variable called "override_getItem" by calling the function "callableToString" on our new function "override_getItem".
+
+Then, we turn to runkit, calling the function "runkit7_function_redefine", which we give the following three arguments:
+
+1. Name of function to redefine
+2. Argument list for the function
+3. Code for new function as a string
