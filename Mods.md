@@ -62,7 +62,7 @@ $overridden_functions = [];
 ```
 
 **2: Add function name of function you want to redeclare**
-
+  
 So, if we want to redeclare the parseRepresentation function from mapfunctions.php, we do the following:
 
 ```php
