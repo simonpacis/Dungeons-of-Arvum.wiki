@@ -48,7 +48,7 @@ These different variables describe how the dungeon will be populated. First, the
 
 Any other .php-file in the "lotr" folder will now automatically be included on server boot. You can write as much code as you want. Take a look at the classes defined in the "core" mod for inspiration on how you can write the different types of items.
 
-### Redeclaring functions
+### Redeclaring functions (only available in the "gamemodes" branch for testing atm)
 You might run into a need of redeclaring functions so you can change the game to exactly how you see fit. As this cannot be done natively in PHP a certain solution has been developed to redeclaring both functions and methods.
 
 First, we will do functions, then methods.
